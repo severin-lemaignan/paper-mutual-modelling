@@ -1,4 +1,4 @@
-
+% this is a test
 TARGET=mutual-modeling.tex
 
 DOT=$(wildcard figs/*.dot)
